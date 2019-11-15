@@ -1,0 +1,5 @@
+### AddressGenerator and AddressParser
+
+Java SDK provides [AddressGenerator](https://github.com/nervosnetwork/ckb-sdk-java/blob/develop/ckb/src/main/java/org/nervos/ckb/utils/address/AddressGenerator.java) and [AddressParser](https://github.com/nervosnetwork/ckb-sdk-java/blob/develop/ckb/src/main/java/org/nervos/ckb/utils/address/AddressParser.java) to generate and parse address.
+
+You can generate address with [lock script](https://github.com/nervosnetwork/ckb-sdk-java/blob/develop/ckb/src/main/java/org/nervos/ckb/type/Script.java) which includes code hash and args (public key blake160 hash as a default) and get [AddressParseResult](https://github.com/nervosnetwork/ckb-sdk-java/blob/develop/ckb/src/main/java/org/nervos/ckb/utils/address/AddressParseResult.java) to parse address which includes lock script, network (mainnet and testnet) and type (short and full address).
