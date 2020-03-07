@@ -1,1 +1,1 @@
-Welcome to the ckb-sdk-java wiki!
+Welcome to the Nervos CKB Java SDK wiki!
